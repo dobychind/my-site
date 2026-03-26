@@ -1,0 +1,66 @@
+{
+  "nav": {
+    "projects": "Projects",
+    "experience": "Experience",
+    "contact": "Contact"
+  },
+  "hero": {
+    "firstName": "Dmitry",
+    "lastName": "Dobychin",
+    "role": "Fullstack Developer",
+    "tagline": "I build things for the web — fast, functional, and a bit unconventional.",
+    "cta": "View projects"
+  },
+  "projects": {
+    "title": "Projects",
+    "view": "View",
+    "ilyakorovin": {
+      "name": "ilyakorovin.com",
+      "description": "Full-cycle e-commerce platform for online trading courses and a paid subscription community. Solo project — from architecture to deployment."
+    },
+    "roseximbank": {
+      "name": "ROSEXIMBANK Dashboards",
+      "description": "Interactive analytics dashboards and anomaly-detection monitoring tools for a state export bank. Pure vanilla JS + ECharts, no frameworks."
+    },
+    "odiumshop": {
+      "name": "odiumshop.ru",
+      "description": "Full-stack e-commerce web shop with a custom backend, Docker-based deployment, and PostgreSQL."
+    },
+    "thdm": {
+      "name": "thdm.ru",
+      "description": "Corporate website for a major bakery goods distributor. Full cycle: design, frontend development, client iterations."
+    }
+  },
+  "experience": {
+    "title": "Experience",
+    "present": "Present",
+    "roseximbank": {
+      "company": "ROSEXIMBANK",
+      "role": "Frontend Developer",
+      "description": "Interactive dashboards and analytics widgets on vanilla JS + ECharts. Automated reporting, cutting prep time from hours to 10 minutes."
+    },
+    "korovin": {
+      "company": "IP Korovin",
+      "role": "Fullstack Developer",
+      "description": "Sole developer on a full e-commerce platform + Telegram bot for subscription management. Next.js, Strapi, aiogram, Docker."
+    },
+    "mossoft": {
+      "company": "Mossoft Web Studio",
+      "role": "Fullstack Developer",
+      "description": "Project-based development of websites and e-commerce stores. Full cycle: Figma to deploy. React, Next.js, Node.js, various CMS."
+    },
+    "adm": {
+      "company": "ADM Systems",
+      "role": "Web Developer",
+      "description": "Built a corporate website from scratch: design, frontend, client sign-off. React + TypeScript + Tailwind."
+    }
+  },
+  "contact": {
+    "title": "Let's build\nsomething.",
+    "subtitle": "Open for freelance projects and full-time roles.",
+    "email": "dimadoby4in@gmail.com",
+    "telegram": "t.me/dobychind",
+    "emailLabel": "Email",
+    "telegramLabel": "Telegram"
+  }
+}
