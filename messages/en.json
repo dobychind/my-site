@@ -29,6 +29,18 @@
     "thdm": {
       "name": "thdm.ru",
       "description": "Corporate website for a major bakery goods distributor. Full cycle: design, frontend development, client iterations."
+    },
+    "cosmeticzone": {
+      "name": "cosmeticzone.ru",
+      "description": "Strapi + TypeScript backend for a B2B professional cosmetics platform. Three user roles: cosmetologist, clinic, distributor. Non-trivial order-assembly logic handling products spread across multiple warehouses, with full purchasing and delivery flow."
+    },
+    "comfortsr": {
+      "name": "comfort-sr.ru",
+      "description": "Corporate website with Netcat CMS integration. Clean visual presentation with polished UI."
+    },
+    "xspb": {
+      "name": "xspb.ru",
+      "description": "Custom design-heavy website built on EvoCMS. One of the most demanding projects in terms of layout complexity and visual execution."
     }
   },
   "experience": {

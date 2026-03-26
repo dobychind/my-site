@@ -19,6 +19,21 @@ export const projects = [
     url: 'https://thdm.ru',
     stack: ['React', 'TypeScript', 'Tailwind CSS'],
   },
+  {
+    id: 'cosmeticzone',
+    url: 'https://cosmeticzone.ru',
+    stack: ['Strapi', 'TypeScript', 'PostgreSQL', 'REST API'],
+  },
+  {
+    id: 'comfortsr',
+    url: 'https://comfort-sr.ru',
+    stack: ['Netcat', 'HTML', 'CSS', 'JavaScript'],
+  },
+  {
+    id: 'xspb',
+    url: 'https://xspb.ru',
+    stack: ['EvoCMS', 'JavaScript', 'CSS'],
+  },
 ] as const;
 
 export type Project = (typeof projects)[number];
